@@ -251,7 +251,7 @@ git fetch <remote>
 The fetch command only downloads the data to your local repository, it doesn’t automatically merge it.
 You have to merge it manually into your work when you’re ready.
 
-git pull
+git pull origin master
 It's essentially a git fetch immediately followed by a git merge
 
 Push
